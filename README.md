@@ -74,3 +74,18 @@ Once installed, invoke it with:
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/image?repos=cyxzdev/Uncodixfy&type=date&legend=top-left)](https://www.star-history.com/?repos=cyxzdev%2FUncodixfy&type=date&legend=top-left)
+
+
+## Support This Project 💜
+
+If Uncodixfy helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/willercerocke) |
+| Open Collective | [💚 Donate](https://opencollective.com/Uncodixfy) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/willercerocke) |
+| Patreon | [🎨 Become a patron](https://patreon.com/willercerocke) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
